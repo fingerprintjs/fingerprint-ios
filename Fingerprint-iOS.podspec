@@ -1,7 +1,7 @@
 Pod::Spec.new do |spec|
   # Name and version
   spec.name         = 'Fingerprint-iOS'
-  spec.version      = '4.3.0'
+  spec.version      = '4.4.0'
 
   # License
   spec.license      = { type: 'Custom', file: 'LICENSE' }
@@ -28,7 +28,7 @@ Pod::Spec.new do |spec|
 
   spec.vendored_frameworks = 'Fingerprint.xcframework'
 
-  checksum = "2b87281840c044e86b8949f27c2d719a84ca595ff5abb868e891e5faba75fa05"
+  checksum = "ffea04006a4bd3459cda4da0627d346d1260eff02034ec70a5387c53339dfd50"
 
   spec.source = {
     :http => "https://fpjs-public.s3.amazonaws.com/ios/#{spec.version}/Fingerprint-#{spec.version}-#{checksum}.xcframework.zip"
