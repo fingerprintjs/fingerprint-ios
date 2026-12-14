@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let checksum = "2b87281840c044e86b8949f27c2d719a84ca595ff5abb868e891e5faba75fa05"
-let version = "4.3.0"
+let checksum = "ffea04006a4bd3459cda4da0627d346d1260eff02034ec70a5387c53339dfd50"
+let version = "4.4.0"
 
 let package = Package(
     name: "Fingerprint",
